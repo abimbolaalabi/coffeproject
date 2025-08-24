@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap");
+
+.storyWrapper{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    position: relative;
+}
+.firstPart{
+    width: 50%;
+    /* height: 70vh; */
+    background: url("https://preview.colorlib.com/theme/coffeeblend/images/about.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.secondPart{
+    width: 50%;
+    min-height: 70vh;
+    background: url("https://preview.colorlib.com/theme/coffeeblend/images/bg_4.jpg");
+}
+.subStoryPart{
+    min-height: 30vh;
+    background-color: #0c0b0e75;
+    display: block;
+    text-wrap: wrap;
+    flex-direction: column;
+    line-height: 5px;
+    padding: 3rem;
+    position: absolute;
+    right: 9rem; 
+    top: 5rem;
+    bottom: 0;
+    width: 50%;
+    /* border: 2px solid green; */
+    /* opacity: 25px; */
+}
+.subStoryPart span{
+     font-family: "Great Vibes", cursive;
+     font-style: normal;
+    font-size: 3rem;
+    font-weight: 600;
+    color: rgb(196, 155, 99);
+    line-height: 0.8;
+    /* border: 2px solid blue; */
+}
+.subStoryPart h1{
+    font-family: "Josefin Sans", Arial, sans-serif;
+    font-weight: 700;
+    color: #ffff;
+    line-height: 1;
+    font-size:39px ;
+    /* border: 2px solid red; */
+}
+
+.story p {
+  color: gray;
+  line-height: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+}
+
+
+@media (max-width:768px){
+  .storyWrapper{
+    display: flex;
+    flex-direction: column;
+  }
+  .storyPart{
+    position: relative;
+  }
+  .firstPart,.secondPart{
+    width: 100%;
+    min-height: 50vh;
+  }
+  .subStoryPart{
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    top: 0;
+    padding: 2rem;
+  }
+  .secondPart{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .subStoryPart span{
+    font-size: 30px;
+  }
+  .subStoryPart h1{
+    font-size: 36px;
+  }
+}

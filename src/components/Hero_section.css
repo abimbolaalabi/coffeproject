@@ -1,0 +1,262 @@
+.hero7_Container{
+    background-color: #0E0B0E;
+    width: 100%;
+    height: 140vh;
+    /* gap: 20px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.hero7_Texts{
+    width: 100%;
+    height: 40%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+    /* background-color: red; */
+    font-family: Arial, Helvetica, sans-serif;
+}
+.hero7_Texts h4{
+    color: #C49B63;
+    font-size: 1.8rem;
+    font-family: "Great Vibes", cursive;
+}
+.hero7_Texts h2{
+    font-family:  "Josefin Sans", Arial, sans-serif;
+    font-size: 36px;
+    color: white;
+}
+.hero7_Texts p{
+    margin-top:  2rem;
+    color:#7C7C7C;
+    font-weight: 300;
+}
+.hero7_Cards{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    /* background-color: blue; */
+    align-items: center;
+    height: 80%;
+    margin-top: 25px;
+    /* gap: 5px; */
+    /* background-color: yellow; */
+}
+.hero7_Image{
+    width: 90%;
+    height: 70vh;
+    display: flex;
+    gap: 15px; 
+    /* background-color: aqua; */
+}
+.hero7_Image img{
+    width: fit-content;
+    height: 65%;
+    cursor: pointer;
+}
+.hero7_Image h3{
+    color: white;
+}
+.hero7_section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.hero7_section h3{
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+.hero7_section p{
+    color: #7C7C7C;
+    font-size: 18px;
+    font-weight:lighter;
+    margin-bottom: 5px;
+}
+.hero7_section span{
+    color: white;
+    font-size: large;
+    margin-top: 8px;
+}
+.hero7_Btn{
+    border: 1px solid #C49B63;
+    color: #C49B63;
+    padding: 10px 5px;
+    background-color: #0E0B0E;
+    width: 40%;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.hero7_Btn:hover{
+    color: white;
+    background-color: #C49B63;
+}
+
+
+
+
+
+@media screen and (max-width: 900px) {
+  .hero7_Container {
+    height: auto;
+    padding: 30px 0;
+  }
+
+  .hero7_Texts {
+    height: auto;
+    padding: 0 15px;
+    text-align: center;
+  }
+
+  .hero7_Texts h2 {
+    font-size: 28px;
+  }
+
+  .hero7_Texts p {
+    font-size: 14px;
+    margin-top: 1rem;
+  }
+
+  .hero7_Cards {
+    flex-wrap: wrap;
+    height: auto;
+    margin-top: 15px;
+  }
+
+  .hero7_Image {
+    flex-wrap: wrap;
+    justify-content: center;
+    height: auto;
+  }
+
+  .hero7_section {
+    width: 45%;
+    margin-bottom: 20px;
+  }
+
+  .hero7_Image img {
+    width: 100%;
+    height: auto;
+  }
+
+  .hero7_Btn {
+    width: 60%;
+  }
+}
+
+@media screen and (max-width: 550px) {
+  .hero7_Container {
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .hero7_Texts {
+    height: auto;
+    padding: 0 10px;
+    text-align: center;
+  }
+
+  .hero7_Texts h2 {
+    font-size: 24px;
+  }
+
+  .hero7_Texts p {
+    font-size: 13px;
+    margin-top: 0.8rem;
+    line-height: 1.4;
+  }
+
+  .hero7_Cards {
+    flex-wrap: wrap;
+    height: auto;
+    margin-top: 10px;
+  }
+
+  .hero7_Image {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    height: auto;
+  }
+
+  .hero7_section {
+    width: 90%;
+    margin-bottom: 15px;
+  }
+
+  .hero7_Image img {
+    width: 100%;
+    height: auto;
+  }
+
+  .hero7_Btn {
+    width: 70%;
+    padding: 8px 0;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .hero7_Container {
+    height: auto;
+    padding: 15px 0;
+  }
+
+  .hero7_Texts {
+    padding: 0 8px;
+    text-align: center;
+  }
+
+  .hero7_Texts h4 {
+    font-size: 1.4rem;
+  }
+
+  .hero7_Texts h2 {
+    font-size: 20px;
+  }
+
+  .hero7_Texts p {
+    font-size: 12px;
+    margin-top: 0.5rem;
+    line-height: 1.3;
+  }
+
+  .hero7_Cards {
+    flex-wrap: wrap;
+    margin-top: 8px;
+    height: auto;
+  }
+
+  .hero7_Image {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    height: auto;
+  }
+
+  .hero7_section {
+    width: 100%;
+    margin-bottom: 12px;
+  }
+
+  .hero7_Image img {
+    width: 100%;
+    height: auto;
+  }
+
+  .hero7_Btn {
+    width: 80%;
+    font-size: 14px;
+    padding: 6px 0;
+  }
+}

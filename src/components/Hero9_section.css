@@ -1,0 +1,284 @@
+.hero9_Container{
+    background-color: #0E0B0E;
+     width: 100%;
+    height: 140vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.hero9_Texts{
+    width: 100%;
+    height: 40%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+    /* background-color: red; */
+    font-family: Arial, Helvetica, sans-serif;
+}
+.hero9_Texts h4{
+    color: #C49B63;
+    font-size: 1.8rem;
+    font-family: "Great Vibes", cursive;
+}
+.hero9_Texts h2{
+    font-family:  "Josefin Sans", Arial, sans-serif;
+    font-size: 36px;
+    color: white;
+}
+.hero9_Texts p{
+    margin-top:  2rem;
+    color:#7C7C7C;
+    font-weight: 300;
+}
+.hero9_Items{
+    /* background-color: aqua; */
+    display: flex;
+    width: 28%;
+    justify-content: center;
+    align-items: flex-end;
+    height: 20%;
+    font-family: Poppins, Arial, sans-serif;
+    /* padding: 20px; */
+}
+.hero9_Items ul .list1{
+    display: flex;
+    color:black;
+    background-color: #C49B63;
+    height: 50px;
+    list-style: none;
+}
+.hero9_Items ul .list2{
+    color: #C49B63;
+}
+.hero9_Items ul .list2:hover{
+    height: 50px;
+    color: black;
+    background-color: #C49B63;
+    cursor: pointer;
+    text-decoration: none;
+}
+.hero9_Items ul .list3:hover{
+    height: 50px;
+    color: black;
+    background-color: #C49B63;
+    cursor: pointer;
+    text-decoration: none;
+}
+.hero9_Items ul .list3{
+    color: #C49B63;
+}
+.hero9_lists{
+    display: flex;
+    /* justify-content: ; */
+    gap: 20px;
+    justify-content: flex-start;
+    align-items: center;
+}
+.list1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    font-size:26px;
+    background-color: black;
+    align-self: center;
+    cursor: pointer;
+}
+.list2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20%;
+    font-size: x-large;
+    text-decoration: underline;
+}
+.list3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    font-size: x-large;
+    text-decoration: underline;
+    cursor: pointer;
+}
+.hero9_Cards{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    /* background-color: blue; */
+    align-items: center;
+    height: 80%;
+    margin-top: 25px;
+}
+.hero9_Image{
+    width: 90%;
+    height: 70vh;
+    display: flex;
+    gap: 15px; 
+    /* background-color: aqua; */
+}
+.hero9_Image img{
+    width: fit-content;
+    height: 65%;
+}
+.hero9_Image h3{
+    color: white;
+}
+.hero9_section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.hero9_section h3{
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+.hero9_section p{
+    color: #7C7C7C;
+    font-size: 18px;
+    font-weight:lighter;
+    margin-bottom: 5px;
+}
+.hero9_section span{
+    color: white;
+    font-size: large;
+    margin-top: 8px;
+}
+.hero9_Btn{
+    border: 1px solid #C49B63;
+    color: #C49B63;
+    padding: 10px 5px;
+    background-color: #0E0B0E;
+    width: 40%;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.hero9_Btn:hover{
+    color: white;
+    background-color: #C49B63;
+}
+
+
+
+@media screen and (max-width: 900px) {
+  .hero9_Container {
+    height: auto;
+    padding: 20px;
+  }
+
+  .hero9_Texts h2 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .hero9_Texts p {
+    text-align: center;
+    font-size: 16px;
+  }
+
+  .hero9_Items {
+    width: 50%;
+    margin-top: 15px;
+  }
+
+  .hero9_Image {
+    flex-wrap: wrap;
+    height: auto;
+    justify-content: center;
+  }
+
+  .hero9_section {
+    width: 45%;
+    margin-bottom: 20px;
+  }
+
+  .hero9_Btn {
+    width: 60%;
+  }
+}
+
+
+@media screen and (max-width: 550px) {
+  .hero9_Texts h2 {
+    font-size: 24px;
+  }
+
+  .hero9_Texts p {
+    font-size: 14px;
+    margin-top: 1rem;
+  }
+
+  .hero9_Items {
+    width: 80%;
+  }
+
+  .hero9_lists {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .list1, .list2, .list3 {
+    width: 100%;
+    font-size: 18px;
+  }
+
+  .hero9_section {
+    width: 100%;
+  }
+
+  .hero9_Image {
+    gap: 10px;
+  }
+
+  .hero9_Btn {
+    width: 80%;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .hero9_Texts h4 {
+    font-size: 1.2rem;
+  }
+
+  .hero9_Texts h2 {
+    font-size: 20px;
+  }
+
+  .hero9_Texts p {
+    font-size: 12px;
+  }
+
+  .hero9_Items {
+    width: 100%;
+  }
+
+  .hero9_lists {
+    gap: 5px;
+  }
+
+  .list1, .list2, .list3 {
+    font-size: 16px;
+    height: 40px;
+  }
+
+  .hero9_section p {
+    font-size: 14px;
+  }
+
+  .hero9_Btn {
+    padding: 8px 4px;
+    font-size: 14px;
+  }
+}

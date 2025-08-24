@@ -1,0 +1,132 @@
+.hero11_Container{
+  /* padding: 60px 20px; */
+  background-color: #0E0B0E;
+  height: 120vh;
+  color:#FFFFFF;
+  text-align: center;
+}
+.hero11_Texts{
+    width: 100%;
+    height: 40%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+}
+.hero11_Texts h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 36px;
+    color: white;
+    margin-bottom: 15px;
+    /* background-color: aqua; */
+}
+
+.hero11_Texts p{
+  width: 40%;
+  height: 30%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-self: center;
+  /* margin: 0 auto 40px; */
+  /* background-color: brown; */
+  color:#7C7C7C;
+  font-weight: 300;
+  margin-bottom: 20px;
+}
+.hero11_Cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.hero11_Image {
+  max-width: 320px;
+  text-align: left;
+}
+.hero11_Image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 15px;
+}
+.hero11_section{
+  font-size: 12px; 
+  color:#7C7C7C;
+  margin-bottom: 5px;
+}
+.hero11_section span {
+   font-size: 16px;
+   margin-right: 10px;
+   cursor: pointer;
+}
+.hero11_Image h4 {
+    font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+.hero11_Image h4:hover{
+    color: #b68d54;
+    cursor: pointer;
+}
+.hero11_Image p {
+  color:#7C7C7C;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+
+
+@media screen and (max-width: 900px) {
+  .hero11_Texts p {
+    width: 60%;
+    font-size: 15px;
+  }
+  .hero11_Cards {
+    gap: 20px;
+  }
+  .hero11_Image {
+    max-width: 280px;
+  }
+}
+
+@media screen and (max-width: 550px) {
+  .hero11_Texts h2 {
+    font-size: 28px;
+  }
+  .hero11_Texts p {
+    width: 80%;
+    font-size: 14px;
+  }
+  .hero11_Cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+  .hero11_Image {
+    max-width: 90%;
+  }
+}
+
+
+@media screen and (max-width: 320px) {
+  .hero11_Texts h2 {
+    font-size: 22px;
+  }
+  .hero11_Texts p {
+    width: 90%;
+    font-size: 13px;
+  }
+  .hero11_Image h4 {
+    font-size: 16px;
+  }
+  .hero11_Image p {
+    font-size: 14px;
+  }
+  .hero11_section span {
+    font-size: 14px;
+  }
+}

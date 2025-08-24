@@ -1,0 +1,123 @@
+.recordWrapper {
+  width: 100%;
+  height: 50vh;
+  background: url("https://preview.colorlib.com/theme/coffeeblend/images/bg_2.jpg");
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7rem;
+  color: transparent;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  flex-wrap: wrap;
+}
+/* .recordPart{
+    width: 100%;
+    height: 70vh;
+    background-color: #c49b63; 
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center; 
+} */
+
+.imgCoffee {
+  width: 7rem;
+  height: 7rem;
+  border: 1px solid #c49b63;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40px;
+  align-self: center;
+}
+
+.recordPart img {
+  width: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #c49b63;
+  background-color: #c49b63;
+}
+.recordPart h1 {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  font-weight: 200;
+  font-size: 20px;
+  margin-bottom: 20px;
+  color:#c49b63 ;
+}
+.recordPart p {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 10px;
+  line-height: 30px;
+  color: white;
+}
+
+@media screen and (max-width: 900px) {
+  .recordWrapper {
+    gap: 3rem;
+    height: auto;
+    padding: 2rem 1rem;
+  }
+
+  .imgCoffee {
+    width: 5rem;
+    height: 5rem;
+    margin-bottom: 20px;
+  }
+
+  .recordPart img {
+    width: 45px;
+  }
+
+  .recordPart h1 {
+    font-size: 18px;
+  }
+
+  .recordPart p {
+    font-size: 14px;
+    line-height: 24px;
+  }
+}
+
+@media screen and (max-width: 550px) {
+  .recordWrapper {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 1.5rem 0;
+    height: auto;
+  }
+
+  .recordPart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .imgCoffee {
+    width: 4.5rem;
+    height: 4.5rem;
+  }
+
+  .recordPart img {
+    width: 35px;
+  }
+
+  .recordPart h1 {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+  .recordPart p {
+    font-size: 12px;
+    line-height: 20px;
+  }
+}

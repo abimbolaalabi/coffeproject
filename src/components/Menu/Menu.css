@@ -1,0 +1,178 @@
+
+.menuWrapper{
+    width: 100%;
+    height: 90vh;
+    background: url("https://preview.colorlib.com/theme/coffeeblend/images/bg_4.jpg");
+    color: black;
+    display: flex;
+    justify-content: center;
+}
+.menuHeader{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+.subMenuPart{
+    width: 40%;
+    height: 37vh;
+    display: block;
+    flex-direction: column;
+    line-height: 16px;
+    padding: 20px;
+  
+}
+.subMenuPart span{
+  font-family: "Great Vibes", cursive;
+  font-style: normal;
+  font-size: 3rem;
+  font-weight: 600;
+  color: rgb(196, 155, 99);
+  line-height: 0.8;
+  margin-bottom: 10px;
+}
+.subMenuPart h1{
+    font-family: "Josefin Sans", Arial, sans-serif;
+    font-weight: 700;
+    color: #ffff;
+    line-height: 1;
+    font-size:39px ;
+    margin-bottom: 10px;
+}
+
+.menu p {
+  color: gray;
+  line-height: 1.5rem;
+  display: flex;
+  font-size: 17px;
+  flex-direction: column;
+  margin-bottom: 30px;
+  /* flex: 1;
+  margin: 0; */
+}
+.btnMenu{
+    padding: 20px 15px;
+    background-color:transparent;
+    border: none;
+    cursor: pointer;
+    border-radius: 2px;
+    border: 1px solid #a78456;
+    color: #a78456;
+    /* margin-left: 18rem; */
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    float: right;
+    width: 30%;
+    margin-top: 20px;
+}
+.btnMenu:hover{
+      background-color: rgb(196, 155, 99);
+      color: white;
+}
+
+.firstImg img{
+    width: 15rem;
+    display: flex;
+    flex-direction: column;
+    /* padding: 10px; */
+}
+.secondImg img{
+    width: 15rem;
+    display: flex;
+    flex-direction: column;
+    /* padding: 19px; */
+}
+.menuPart{
+    width: 100%;
+    height: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+@media screen and (max-width: 900px) {
+  .menuPart {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .subMenuPart {
+    width: 80%;
+    height: auto;
+    text-align: center;
+    align-items: center;
+  }
+
+  .menuHeader {
+    align-items: center;
+  }
+
+  .btnMenu {
+    margin-left: 0;
+    margin-top: 15px;
+  }
+
+  .imgWrapper {
+    /* flex-wrap: wrap; */
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    height:8rem;
+  }
+
+  .firstImg img,
+  .secondImg img {
+    width: 12rem;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+
+@media screen and (max-width: 550px) {
+  .subMenuPart span {
+    font-size: 18px;
+  }
+
+  .subMenuPart h1 {
+    font-size: 28px;
+  }
+
+  .menu p {
+    font-size: 15px;
+  }
+
+  .firstImg img,
+  .secondImg img {
+    /* width: 10rem; */
+    /* padding: 8px; */
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+
+@media screen and (max-width: 320px) {
+  .subMenuPart span {
+    font-size: 2rem;
+  }
+
+  .subMenuPart h1 {
+    font-size: 22px;
+  }
+
+  .menu p {
+    font-size: 0.85rem;
+    line-height: 1.3rem;
+  }
+
+  .firstImg img,
+  .secondImg img {
+    background-color: brown;
+    width: 8rem;
+    padding: 6px;
+    display: flex;
+    flex-direction: column;
+  }
+}
