@@ -1,12 +1,25 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import './Header.css';
 
 const Header = () => {
     const [menuOpen, setMenuOpen] = useState(false);
+    const [show, setShow] = useState(false)
+
+    useEffect(()=>{
+        const run = () => {
+            setShow(window.scrollY > 100)
+        }
+
+        window.addEventListener("scroll", run)
+        
+        return ()=>{
+            window.removeEventListener("scroll", run)
+        }
+    }, [])
 
     return (
         <div>
-            <div className='headerWrapper'>
+            <div className={show? "active" : "headerWrapper"}>
                 <div>
                     <p style={{ fontSize: "20px", fontWeight: "normal" }}>COFFEE</p>
                     <p style={{ display: "flex", justifyContent: "center", textAlign: "center", fontSize: "12px" }}>BLEND</p>

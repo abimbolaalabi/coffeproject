@@ -20,9 +20,9 @@ const Background = () => {
                                 <Button text="View Menu" className="secondBtn" />
                             </div>
                             <div className="icons">
-                                <i class="fa-regular fa-circle-dot" style={{color:"white"}}></i>
-                                <i class="fa-regular fa-circle-dot" style={{color:"#8a898c"}}></i>
-                                <i class="fa-regular fa-circle-dot" style={{color:"#8a898c"}}></i>
+                                <i className="fa-regular fa-circle-dot" style={{color:"white"}}></i>
+                                <i className="fa-regular fa-circle-dot" style={{color:"#8a898c"}}></i>
+                                <i className="fa-regular fa-circle-dot" style={{color:"#8a898c"}}></i>
                             </div>
 
 
